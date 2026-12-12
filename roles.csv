@@ -3,7 +3,7 @@ Role,show,Committee,Currently,group
 [Treasurer](treasurer.qmd),yes,yes,Andrew Duggan,
 [Secretary](secretary.qmd),yes,yes,Claire Welsh,
 [Vice Chair](vice-chair.qmd),yes,yes,Andrew Archibald,
-[Membership Secretary](membership-secretary.qmd),yes,yes,Andy Dennis,
+[Membership Secretary](membership-secretary.qmd),yes,yes,Stacey Luke,
 [Competition Secretary](competition-secretary.qmd),yes,,Louise Coats/Claire Welsh,
 [Coaches Representative](coach-representative.qmd),yes,yes,Joe Waugh,
 [SwimMark Coordinator](swimmark-coordinator.qmd),yes,,Clare Campbell,
@@ -15,7 +15,6 @@ Role,show,Committee,Currently,group
 [Workforce Coordinator](workforce-coordinator.qmd),yes,yes,,
 Coach ,,,Nancy Robinson,Lower Teaching
 Coach ,,,Matt Kemp,Lower Teaching
-Coach ,,,Brett Ellis,Lower Teaching
 Coach ,,,Andrew Duggan,Lower Teaching
 Coach ,,,Helen Waugh,Upper Teaching
 Coach ,,,Joe Waugh,Upper Teaching
@@ -26,3 +25,4 @@ Coach ,,,Graeme Simpson,Lower Teaching
 Coach ,,,Chris Hoskin,Lower Teaching
 Coach ,,,Paul Mooney,Lower Teaching
 Coach ,,,Richard Pryer,Lower Teaching
+[Meet Manager](meet-manager.qmd),yes,,Louise Coats (interim),
